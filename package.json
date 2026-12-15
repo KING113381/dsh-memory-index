@@ -1,0 +1,50 @@
+{
+  "name": "dsh-memory-index",
+  "version": "0.1.0",
+  "description": "Read-only cross-workspace memory index for DeepSeek Harness",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "test"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "memory-index"
+  ],
+  "license": "MIT",
+  "author": "KING113381",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KING113381/dsh-memory-index.git"
+  },
+  "homepage": "https://github.com/KING113381/dsh-memory-index#readme",
+  "bugs": {
+    "url": "https://github.com/KING113381/dsh-memory-index/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/memory-index.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

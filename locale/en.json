@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cross-workspace memory index",
+    "description": "Read-only search across dsh-memory and DS Bot's own, group and team memory. Adds memory_index_search, memory_index_read and memory_index_status. It never modifies, copies or adds to the original memories and registers no write tools."
+  }
+}

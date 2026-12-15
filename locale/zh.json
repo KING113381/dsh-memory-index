@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "跨工作区总记忆索引",
+    "description": "只读检索 dsh-memory 与 DS Bot 的 own、group、team 记忆。新增 memory_index_search、memory_index_read、memory_index_status 三个只读工具；不修改、不复制、不新增原记忆，也不注册写工具。"
+  }
+}
